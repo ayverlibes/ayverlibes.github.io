@@ -79,7 +79,7 @@
   $('greeting').textContent = h < 5 ? 'Good night.' : h < 12 ? 'Good morning.' : h < 18 ? 'Good afternoon.' : 'Good evening.';
   $('today').textContent = now.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
 
-  /* ---------- Nourish: calories left (same rule as the app) ---------- */
+  /* ---------- Calorie Tracker: calories left (same rule as the app) ---------- */
 
   function nourish() {
     var d = read('nourish:data:v1');

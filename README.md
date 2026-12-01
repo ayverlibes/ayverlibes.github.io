@@ -3,7 +3,7 @@
 Every personal tracker in one place: **https://ayverlibes.github.io/**
 
 - **Live trackers** with today's numbers:
-  - [Nourish](https://ayverlibes.github.io/nourish/): calories left today, eaten and burned ([repo](https://github.com/ayverlibes/nourish))
+  - [Calorie Tracker](https://ayverlibes.github.io/nourish/): calories left today, eaten and burned ([repo](https://github.com/ayverlibes/nourish))
   - [Flight Log](https://ayverlibes.github.io/my-flight-log/): flights flown, miles, countries and the next flight ([repo](https://github.com/ayverlibes/my-flight-log))
 - **Lists** on this site, each with a summary on the hub:
   - [Aesthetic](https://ayverlibes.github.io/aesthetic/) — everyday carry, accessories, jewelry, tech, home, office, fragrance (`data/aesthetic.json`)
