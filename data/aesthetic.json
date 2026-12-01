@@ -1,0 +1,174 @@
+{
+ "title": "Aesthetic",
+ "groups": [
+  {
+   "name": "EDC",
+   "items": [
+    {
+     "name": "iPhone",
+     "url": "https://www.apple.com/shop/product/ftm43ll/a/refurbished-iphone-15-256gb-black-unlocked"
+    },
+    {
+     "name": "iPhone Case",
+     "url": "https://bellroy.com/products/phone-case-3-card?color=black&material=leather&size=i17promax"
+    },
+    {
+     "name": "iPhone Screen Protector",
+     "url": "https://www.bestbuy.com/product/zagg-glass-defense-screen-protector-for-apple-iphone-15-clear/J39Q4WZWV2"
+    },
+    {
+     "name": "Watch",
+     "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-gps-midnight-aluminum-dark-gray-sport-loop-onesize-se"
+    },
+    {
+     "name": "Wallet",
+     "url": "https://bellroy.com/products/hide-and-seek-wallet?color=black&material=leather_rfid&size=hi"
+    },
+    {
+     "name": "ID Card Case",
+     "url": "https://www.coachoutlet.com/products/slim-id-card-case-in-signature-canvas/CW366+MI5.html"
+    },
+    {
+     "name": "Key Cover",
+     "url": "https://bellroy.com/products/key-cover?color=black&material=leather&size=standard"
+    }
+   ]
+  },
+  {
+   "name": "Accessories",
+   "items": [
+    {
+     "name": "Backpack"
+    },
+    {
+     "name": "Gym Bag",
+     "url": "https://www.gymshark.com/products/gymshark-active-holdall-small-black-aw24"
+    },
+    {
+     "name": "Travel Wallet",
+     "url": "https://www.coachoutlet.com/products/passport-card-case/CU131+QB/BK.html"
+    },
+    {
+     "name": "Sunglasses",
+     "url": "https://www.quince.com/women/charlie-polarized-acetate-sunglasses?color=tortoise-with-brown-lens&gender=men"
+    },
+    {
+     "name": "Blue Light Glasses",
+     "url": "https://www.amazon.com/dp/B07WF1R28L"
+    }
+   ]
+  },
+  {
+   "name": "Jewelry",
+   "items": [
+    {
+     "name": "Earrings",
+     "url": "https://www.etsy.com/listing/1271597011/mens-earrings-3mm-mens-stud-earrings?variation0=2737397446&variation1=5431429346"
+    },
+    {
+     "name": "Stainless Steel Ring",
+     "url": "https://www.etsy.com/listing/891857920/simple-stainless-steel-ring-basic-band?variation0=1634519978&variation1=1650231107"
+    },
+    {
+     "name": "Silver Snake Ring",
+     "url": "https://www.etsy.com/listing/836335490/ouroboros-ring-snake-ring-sterling?variation0=2017648085&variation1=1492165979"
+    },
+    {
+     "name": "Stainless Steel Bracelet",
+     "url": "https://www.etsy.com/listing/1082685988/stainless-steel-bracelet-unisex-high?variation0=5680108456"
+    }
+   ]
+  },
+  {
+   "name": "Tech",
+   "items": [
+    {
+     "name": "PC",
+     "url": "https://pcpartpicker.com/user/tyklib/saved/3mQMCJ"
+    },
+    {
+     "name": "Laptop",
+     "url": "https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/flex-series/flex-15iml/81xh/81xh0001us/mp1nzrzm"
+    },
+    {
+     "name": "Monitor (main)"
+    },
+    {
+     "name": "Monitor (secondary)"
+    },
+    {
+     "name": "Mouse",
+     "url": "https://www.amazon.com/Logitech-LIGHTSYNC-Wired-Gaming-Mouse/dp/B07YN82X3B?s=videogames"
+    },
+    {
+     "name": "Keyboard",
+     "url": "https://www.amazon.com/dp/B07S92QBCJ"
+    },
+    {
+     "name": "Speaker",
+     "url": "https://www.amazon.com/JBL-Portable-Waterproof-Wireless-Bluetooth/dp/B07HKQ6YGX"
+    },
+    {
+     "name": "Webcam",
+     "url": "https://www.logitech.com/en-us/shop/p/c922-pro-stream-webcam"
+    },
+    {
+     "name": "AirPods Pro",
+     "url": "https://www.bestbuy.com/product/apple-airpods-pro-white/JJ8XJPJKV7/sku/10734682"
+    },
+    {
+     "name": "Headphones",
+     "url": "https://www.amazon.com/dp/B0BS1PRC4L"
+    }
+   ]
+  },
+  {
+   "name": "Bedroom",
+   "items": [
+    {
+     "name": "Lamp",
+     "url": "https://embarkdesignlabs.com/products/tree-house"
+    }
+   ]
+  },
+  {
+   "name": "Bathroom",
+   "items": [
+    {
+     "name": "Toiletry Bag",
+     "url": "https://www.duluthtrading.com/lifetime-leather-toiletry-kit-37211.html"
+    }
+   ]
+  },
+  {
+   "name": "Office",
+   "items": [
+    {
+     "name": "Fountain Pen",
+     "url": "https://www.montblanc.com/en-us/meisterstuck-burgundy-red-classique-fountain-pen-MB133014M.html"
+    },
+    {
+     "name": "Notebook",
+     "url": "https://www.amazon.com/dp/B07PXL17NV"
+    },
+    {
+     "name": "Pigment Liner Pens",
+     "url": "https://www.amazon.com/Staedtler-Pigment-Liner-Fineliner-Assorted/dp/B01MRXOBVY"
+    }
+   ]
+  },
+  {
+   "name": "Fragrance",
+   "items": [
+    {
+     "name": "Ralph’s Club Eau de Parfum",
+     "url": "https://www.ralphlauren.com/men-accessories-fragrance/ralph%E2%80%99s-club-eau-de-parfum/0044564052.html"
+    },
+    {
+     "name": "L’Homme Idéal De Guerlain Paris Eau De Toilette",
+     "url": "https://www.guerlain.com/us/en-us/p/l%E2%80%99homme-ideal-de-guerlain-paris-eau-de-toilette-P030185.html"
+    }
+   ]
+  }
+ ]
+}

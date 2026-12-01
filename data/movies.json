@@ -1,0 +1,90 @@
+{
+ "title": "Movie List",
+ "upNext": [
+  "The Odyssey"
+ ],
+ "wantToWatch": [
+  "Nightcrawler",
+  "Down to Earth",
+  "Lords of Dogtown",
+  "The Boys in the Boat",
+  "Heat",
+  "Speed",
+  "The Town",
+  "Good Will Hunting",
+  "Dead Poets Society"
+ ],
+ "watched": [
+  {
+   "year": 2026,
+   "titles": [
+    "Backrooms",
+    "Princess Mononoke",
+    "Fast Charlie",
+    "Spider-Man: Brand New Day",
+    "The World Outside",
+    "Coraline",
+    "You Can See Everything"
+   ]
+  },
+  {
+   "year": 2025,
+   "titles": [
+    "Superman",
+    "The Fantastic Four: First Steps",
+    "Freelance",
+    "Happy Gilmore 2",
+    "Free Solo",
+    "The Surfer",
+    "Wake Up Dead Man: A Knives Out Mystery",
+    "F1"
+   ]
+  },
+  {
+   "year": 2024,
+   "titles": [
+    "Deadpool & Wolverine",
+    "Kill Bill: Vol. 1"
+   ]
+  },
+  {
+   "year": 2023,
+   "titles": [
+    "Avatar: The Way of Water",
+    "Oppenheimer",
+    "Barbie"
+   ]
+  },
+  {
+   "year": 2022,
+   "titles": [
+    "Doctor Strange in the Multiverse of Madness",
+    "Thor: Love and Thunder",
+    "The Lord of the Rings: The Fellowship of the Ring",
+    "The Lord of the Rings: The Two Towers",
+    "The Lord of the Rings: The Return of the King",
+    "Glass Onion: A Knives Out Mystery"
+   ]
+  },
+  {
+   "year": 2021,
+   "titles": [
+    "Knives Out",
+    "The King",
+    "Casino Royale"
+   ]
+  },
+  {
+   "year": 2020,
+   "titles": [
+    "Spirited Away",
+    "Princess Mononoke",
+    "Howl's Moving Castle",
+    "Castle in the Sky",
+    "Kiki's Delivery Service",
+    "The Cat Returns",
+    "The Tale of The Princess Kaguya"
+   ]
+  }
+ ]
+}

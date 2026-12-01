@@ -1,0 +1,298 @@
+/* List pages (movies, reading, aesthetic). Loaded after hub.css, which holds the colours and type.
+   Compile: npx sass --no-source-map lists.scss lists.css */
+
+.back {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.title {
+  margin: 48px 0 10px;
+  font-size: clamp(2.6rem, 9vw, 4.6rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+/* ---------- big numbers ---------- */
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 56px;
+  margin: 40px 0 8px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  &__value {
+    font-size: clamp(2.8rem, 8vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 0.9;
+  }
+  &__value--accent {
+    color: var(--accent);
+    text-shadow: 0 0 30px rgba(34, 228, 255, 0.25);
+  }
+  &__label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--ink-2);
+  }
+}
+
+/* ---------- sections and rows ---------- */
+
+.block {
+  padding-top: 44px;
+
+  &__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  &__extra {
+    font-size: 0.8rem;
+    color: var(--ink-3);
+  }
+}
+
+.feature {
+  margin: 10px 0 0;
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--accent);
+
+  &__meta {
+    margin: 8px 0 0;
+    color: var(--ink-2);
+    font-size: 0.9rem;
+  }
+}
+
+.feature-book .open {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+
+  &__link {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-width: 0;
+
+    &:hover .row__name {
+      color: var(--accent);
+    }
+    &:hover .row__go {
+      color: var(--accent);
+    }
+  }
+  &:has(.row__link) {
+    padding: 0;
+  }
+  &__link {
+    padding: 13px 0;
+  }
+  &__main {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+  }
+  &__name {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: color 0.15s;
+  }
+  &__meta {
+    font-size: 0.78rem;
+    color: var(--ink-3);
+  }
+  &__meta--muted {
+    font-style: italic;
+  }
+  &__side {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+  }
+  &__go {
+    flex-shrink: 0;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--ink-3);
+    transition: color 0.15s;
+  }
+}
+
+.rows--numbered {
+  counter-reset: n;
+
+  .row::before {
+    counter-increment: n;
+    content: counter(n, decimal-leading-zero);
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--ink-3);
+    width: 28px;
+    flex-shrink: 0;
+  }
+  .row {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+}
+
+/* watched, by year */
+.year {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 24px;
+  padding: 26px 0;
+  border-top: 1px solid var(--line);
+
+  &__side {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  &__num {
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+  }
+  &__count {
+    font-size: 0.78rem;
+    color: var(--ink-3);
+  }
+  .rows {
+    border-top: 0;
+  }
+  .row:last-child {
+    border-bottom: 0;
+  }
+  .row {
+    padding: 8px 0;
+  }
+}
+
+/* reading */
+.dots {
+  display: inline-flex;
+  gap: 4px;
+
+  i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+  }
+  i.on {
+    background: var(--ink);
+  }
+}
+
+.status {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  min-width: 104px;
+  text-align: right;
+
+  &--reading {
+    color: var(--accent);
+    font-weight: 500;
+  }
+  &--finished {
+    color: var(--ink-2);
+  }
+}
+
+/* aesthetic: category columns */
+.board {
+  columns: 3 280px;
+  column-gap: 48px;
+  margin-top: 20px;
+}
+
+.group {
+  break-inside: avoid;
+  padding-top: 28px;
+
+  &__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  &__name {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+  }
+  &__count {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink-3);
+  }
+}
+
+@media (max-width: 680px) {
+  .year {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .status {
+    min-width: 0;
+  }
+  .row--book .row__link {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

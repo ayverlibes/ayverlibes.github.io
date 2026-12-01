@@ -280,6 +280,15 @@ button {
   color: var(--ink-3);
 }
 
+.list--page .list__name {
+  color: var(--ink);
+}
+
+.list--page .list__go {
+  font-size: 1rem;
+  color: var(--accent);
+}
+
 .list--empty .list__go {
   color: var(--accent);
 }

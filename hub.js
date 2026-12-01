@@ -5,14 +5,37 @@
 (function () {
   'use strict';
 
-  // Lists that live in Notion. Paste a link here to make it the default on every device,
-  // or use "Edit links" on the page (saved in this browser only).
+  // Lists. Ones with a `page` live on this site (their data is in data/<id>.json); the rest link out to Notion.
+  // For a Notion list, paste its link in `url` to make it the default on every device, or use "Edit links"
+  // on the page (saved in this browser only).
   var LISTS = [
-    { id: 'aesthetic', name: 'My aesthetic', about: 'Looks, palettes and references', url: '' },
-    { id: 'movies', name: 'Movie list', about: 'To watch and watched', url: '' },
-    { id: 'reading', name: 'Reading list', about: 'Books and long reads', url: '' },
-    { id: 'cooking', name: 'Cooking list', about: 'Recipes to make and keep', url: '' },
+    { id: 'aesthetic', name: 'Aesthetic', page: 'aesthetic/', about: 'Everyday carry, tech, jewelry and more' },
+    { id: 'movies', name: 'Movies', page: 'movies/', about: 'Watched and want to watch' },
+    { id: 'reading', name: 'Reading', page: 'reading/', about: 'Books finished and in progress' },
+    { id: 'cooking', name: 'Cooking list', about: 'Recipes to make and keep · in Notion', url: '' },
   ];
+
+  // one-line live summary for each on-site list
+  var SUMMARY = {
+    aesthetic: function (d) {
+      var n = d.groups.reduce(function (t, g) {
+        return t + g.items.length;
+      }, 0);
+      return n + ' pieces · ' + d.groups.length + ' categories';
+    },
+    movies: function (d) {
+      return (d.upNext.length ? 'Up next: ' + d.upNext[0] + ' · ' : '') + d.wantToWatch.length + ' to watch';
+    },
+    reading: function (d) {
+      var now = d.books.filter(function (b) {
+        return b.status === 'Reading';
+      })[0];
+      var done = d.books.filter(function (b) {
+        return b.status === 'Finished';
+      }).length;
+      return (now ? 'Reading: ' + now.name.replace(/\s*\(.*\)$/, '') + ' · ' : '') + done + ' finished';
+    },
+  };
 
   var $ = function (id) {
     return document.getElementById(id);
@@ -210,21 +233,64 @@
     return saved[l.id] || l.url;
   }
 
+  function listRow(href, external, name, about, go, onClick) {
+    var a = document.createElement(href ? 'a' : 'button');
+    a.className = 'list' + (href ? (external ? '' : ' list--page') : ' list--empty');
+    if (href) {
+      a.href = href;
+      if (external) {
+        a.target = '_blank';
+        a.rel = 'noopener';
+      }
+    } else {
+      a.type = 'button';
+      a.addEventListener('click', onClick);
+    }
+    var text = document.createElement('span');
+    text.className = 'list__text';
+    var n = document.createElement('span');
+    n.className = 'list__name';
+    n.textContent = name;
+    var ab = document.createElement('span');
+    ab.className = 'list__about';
+    ab.textContent = about;
+    text.appendChild(n);
+    text.appendChild(ab);
+    var g = document.createElement('span');
+    g.className = 'list__go';
+    g.textContent = go;
+    a.appendChild(text);
+    a.appendChild(g);
+    return { el: a, about: ab };
+  }
+
   function renderLists() {
     var ul = $('lists');
     ul.innerHTML = '';
     LISTS.forEach(function (l) {
       var li = document.createElement('li');
-      var url = linkFor(l);
-      if (editing) {
+      if (l.page) {
+        var row = listRow(l.page, false, l.name, l.about, '→');
+        li.appendChild(row.el);
+        fetch('data/' + l.id + '.json')
+          .then(function (r) {
+            return r.ok ? r.json() : null;
+          })
+          .then(function (d) {
+            if (d && SUMMARY[l.id]) row.about.textContent = SUMMARY[l.id](d);
+          })
+          .catch(function () {});
+      } else if (editing) {
         li.className = 'list list--edit';
         var label = document.createElement('label');
-        label.innerHTML = '<span class="list__name"></span>';
-        label.firstChild.textContent = l.name;
+        var nm = document.createElement('span');
+        nm.className = 'list__name';
+        nm.textContent = l.name;
+        label.appendChild(nm);
         var input = document.createElement('input');
         input.type = 'url';
         input.placeholder = 'https://www.notion.so/…';
-        input.value = url;
+        input.value = linkFor(l);
         input.addEventListener('change', function () {
           var v = input.value.trim();
           if (v && !/^https:\/\//i.test(v)) v = 'https://' + v;
@@ -235,34 +301,12 @@
         label.appendChild(input);
         li.appendChild(label);
       } else {
-        var a = document.createElement(url ? 'a' : 'button');
-        a.className = 'list' + (url ? '' : ' list--empty');
-        if (url) {
-          a.href = url;
-          a.target = '_blank';
-          a.rel = 'noopener';
-        } else {
-          a.type = 'button';
-          a.addEventListener('click', function () {
+        var url = linkFor(l);
+        li.appendChild(
+          listRow(url, true, l.name, l.about, url ? 'Notion ↗' : 'Add link', function () {
             toggleEdit(true);
-          });
-        }
-        var text = document.createElement('span');
-        text.className = 'list__text';
-        var name = document.createElement('span');
-        name.className = 'list__name';
-        name.textContent = l.name;
-        var about = document.createElement('span');
-        about.className = 'list__about';
-        about.textContent = l.about;
-        text.appendChild(name);
-        text.appendChild(about);
-        var go = document.createElement('span');
-        go.className = 'list__go';
-        go.textContent = url ? 'Notion ↗' : 'Add link';
-        a.appendChild(text);
-        a.appendChild(go);
-        li.appendChild(a);
+          }).el
+        );
       }
       ul.appendChild(li);
     });
@@ -270,7 +314,7 @@
 
   function toggleEdit(on) {
     editing = on;
-    $('edit-links').textContent = on ? 'Done' : 'Edit links';
+    $('edit-links').textContent = on ? 'Done' : 'Edit Notion links';
     $('links-note').hidden = !on;
     renderLists();
     if (on) {

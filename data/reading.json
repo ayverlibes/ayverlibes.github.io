@@ -1,0 +1,72 @@
+{
+ "title": "Reading List",
+ "books": [
+  {
+   "name": "Planting Design",
+   "type": "Education",
+   "author": "Theodore D. Walker",
+   "year": 1991,
+   "status": "Finished",
+   "score": 4,
+   "notion": "https://app.notion.com/p/Planting-Design-baa9869fe1234d1caa69d4fa938dea47"
+  },
+  {
+   "name": "Plan Graphics (5th Edition)",
+   "type": "Education",
+   "author": "Theodore D. Walker & David A. Davis",
+   "year": 1999,
+   "status": "Finished",
+   "score": 3,
+   "notion": "https://app.notion.com/p/Plan-Graphics-5th-Edition-2b43c3c89bc88022a4d9cf0615cc6d77"
+  },
+  {
+   "name": "Drawing and Designing with Confidence: A Step-by-Step Guide",
+   "type": "Education",
+   "author": "Mike W. Lin",
+   "year": 1993,
+   "status": "Finished",
+   "score": 4,
+   "notion": "https://app.notion.com/p/Drawing-and-Designing-with-Confidence-A-Step-by-Step-Guide-2743c3c89bc880d8b2e5ce1911b618b2"
+  },
+  {
+   "name": "The Landscape Imagination: Collected Essays of James Corner 1990–2010",
+   "type": "Education",
+   "author": "James Corner",
+   "year": 2014,
+   "status": "Finished",
+   "score": 5,
+   "notion": "https://app.notion.com/p/The-Landscape-Imagination-Collected-Essays-of-James-Corner-1990-2010-2653c3c89bc8808681fae673a9c736e2"
+  },
+  {
+   "name": "The Death and Life of Great American Cities",
+   "type": "Education",
+   "author": "Jane Jacobs",
+   "year": 1961,
+   "status": "Finished",
+   "score": 4,
+   "notion": "https://app.notion.com/p/The-Death-and-Life-of-Great-Ametican-Cities-1343c3c89bc880cab4a8eb974906030a"
+  },
+  {
+   "name": "Design with Nature (25th Anniversary Edition)",
+   "type": "Education",
+   "author": "Ian McHarg",
+   "year": 1995,
+   "status": "Reading",
+   "notion": "https://app.notion.com/p/Design-with-Nature-25th-Anniversary-Edition-2b43c3c89bc880aa9a0aeb374c669ca5"
+  },
+  {
+   "name": "Graphic Communication as a Design Tool",
+   "type": "Education",
+   "author": "Omar Faruque",
+   "year": 1984,
+   "status": "Ready to start",
+   "notion": "https://app.notion.com/p/Graphic-Communication-as-a-Design-Tool-dce87f737d7c49deb1f2ae87a0ba30cd"
+  }
+ ],
+ "explore": [
+  {
+   "name": "Forbes — the 50 most influential books",
+   "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/50-most-influential-books/"
+  }
+ ]
+}
