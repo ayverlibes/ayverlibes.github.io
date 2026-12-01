@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050506" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Hub" />
+    <meta name="description" content="Every personal tracker in one place." />
+    <link rel="icon" href="data:," />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="hub.css" />
+    <title>Hub</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="top">
+        <div class="brand"><span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand__name">Hub</span></div>
+        <span class="kicker" id="today"></span>
+      </header>
+
+      <h1 class="greeting" id="greeting">Hello.</h1>
+
+      <section aria-labelledby="live-title">
+        <h2 class="section-title" id="live-title"><span class="live-dot" aria-hidden="true"></span>Live trackers</h2>
+        <div class="live">
+          <a class="tracker" href="/nourish/" id="nourish">
+            <span class="kicker">Nourish · Calories</span>
+            <span class="big big--accent" id="n-big">—</span>
+            <span class="caption" id="n-caption">calories left today</span>
+            <span class="meta" id="n-meta">Nothing logged yet today</span>
+            <span class="open">Open Nourish <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="tracker" href="/my-flight-log/" id="flights">
+            <span class="kicker">Flight Log</span>
+            <span class="big" id="f-big">—</span>
+            <span class="caption">flights flown</span>
+            <span class="meta" id="f-meta">Loading…</span>
+            <span class="next" id="f-next" hidden></span>
+            <span class="open">Open Flight Log <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="notion-title">
+        <div class="section-head">
+          <h2 class="section-title" id="notion-title">In Notion</h2>
+          <button class="link" id="edit-links" type="button">Edit links</button>
+        </div>
+        <ul class="lists" id="lists"></ul>
+        <p class="note" id="links-note" hidden>Paste each page’s link from Notion (Share → Copy link). They’re saved in this browser.</p>
+      </section>
+    </div>
+    <script src="hub.js"></script>
+  </body>
+</html>
