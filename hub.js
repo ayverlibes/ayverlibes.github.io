@@ -114,6 +114,9 @@
       if (iso(t) === today && hours >= 3) resting = (day.resting * 24) / hours;
     }
     var p = s.profile || {};
+    var est = p.weightKg && p.heightCm && p.age && p.sex ? 10 * p.weightKg + 6.25 * p.heightCm - 5 * p.age + (p.sex === 'male' ? 5 : -161) : null;
+    // same cap as the app: a pace projection is never more than 1.5x the profile estimate, or 3,000 kcal
+    if (resting != null && !past.length) resting = Math.min(resting, est != null ? est * 1.5 : 3000);
     if (resting == null && p.weightKg && p.heightCm && p.age && p.sex) {
       resting = 10 * p.weightKg + 6.25 * p.heightCm - 5 * p.age + (p.sex === 'male' ? 5 : -161);
     }
